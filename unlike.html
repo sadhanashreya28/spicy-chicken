@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Spicy Chicken Restaurant</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+
+      background-image: url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092");
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      font-size: 24px;
+    }
+
+    button {
+      margin: 10px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background: orange;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    #menu, #about {
+      display: none;
+      margin: 20px auto;
+      padding: 15px;
+      width: 70%;
+      background: rgba(0, 0, 0, 0.6);
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🌶️ Spicy Chicken Restaurant 🍗</header>
+
+  <button onclick="showMenu()">View Menu</button>
+  <button onclick="showAbout()">About Us</button>
+
+  <div id="menu">
+    <h2>Menu</h2>
+    <p>🔥 Spicy Chicken Wings</p>
+    <p>🍗 Crispy Chicken Burger</p>
+    <p>🌮 Chicken Tacos</p>
+    <p>🍲 Hot Chicken Soup</p>
+  </div>
+
+  <div id="about">
+    <h2>About Us</h2>
+    <p>We make the best spicy chicken dishes in town!</p>
+  </div>
+
+  <script>
+    function showMenu() {
+      document.getElementById("menu").style.display = "block";
+      document.getElementById("about").style.display = "none";
+    }
+    function showAbout() {
+      document.getElementById("about").style.display = "block";
+      document.getElementById("menu").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
